@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T13:23:55.440079+00:00",
+  "last_updated": "2026-12-24T22:29:48.590500+00:00",
   "locations": [
     {
       "name": "New York, NY",
@@ -7,7 +7,7 @@
       "lon": -74.006,
       "filename": "new_york-ny.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:23:56.243828+00:00"
+      "model_run": "2026-12-24T22:29:49.331633+00:00"
     },
     {
       "name": "Los Angeles, CA",
@@ -15,7 +15,7 @@
       "lon": -118.2437,
       "filename": "los_angeles-ca.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:23:57.144488+00:00"
+      "model_run": "2026-12-24T22:29:49.959165+00:00"
     },
     {
       "name": "Chicago, IL",
@@ -23,7 +23,7 @@
       "lon": -87.6298,
       "filename": "chicago-il.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:23:58.010870+00:00"
+      "model_run": "2026-12-24T22:29:50.606557+00:00"
     },
     {
       "name": "Houston, TX",
@@ -31,7 +31,7 @@
       "lon": -95.3698,
       "filename": "houston-tx.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:23:58.800165+00:00"
+      "model_run": "2026-12-24T22:29:51.249917+00:00"
     },
     {
       "name": "Phoenix, AZ",
@@ -39,7 +39,7 @@
       "lon": -112.074,
       "filename": "phoenix-az.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:23:59.514936+00:00"
+      "model_run": "2026-12-24T22:29:51.878367+00:00"
     },
     {
       "name": "Philadelphia, PA",
@@ -47,7 +47,7 @@
       "lon": -75.1652,
       "filename": "philadelphia-pa.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:24:00.284852+00:00"
+      "model_run": "2026-12-24T22:29:52.563565+00:00"
     },
     {
       "name": "San Antonio, TX",
@@ -55,7 +55,7 @@
       "lon": -98.4936,
       "filename": "san_antonio-tx.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:24:00.989533+00:00"
+      "model_run": "2026-12-24T22:29:53.212887+00:00"
     },
     {
       "name": "San Diego, CA",
@@ -63,7 +63,7 @@
       "lon": -117.1611,
       "filename": "san_diego-ca.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:24:01.743992+00:00"
+      "model_run": "2026-12-24T22:29:53.851958+00:00"
     },
     {
       "name": "Dallas, TX",
@@ -71,7 +71,7 @@
       "lon": -96.797,
       "filename": "dallas-tx.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:24:02.498677+00:00"
+      "model_run": "2026-12-24T22:29:54.476125+00:00"
     },
     {
       "name": "Denver, CO",
@@ -79,7 +79,7 @@
       "lon": -104.9903,
       "filename": "denver-co.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:24:03.279402+00:00"
+      "model_run": "2026-12-24T22:29:55.105145+00:00"
     },
     {
       "name": "Seattle, WA",
@@ -87,7 +87,7 @@
       "lon": -122.3321,
       "filename": "seattle-wa.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:24:04.171461+00:00"
+      "model_run": "2026-12-24T22:29:55.723228+00:00"
     },
     {
       "name": "Miami, FL",
@@ -95,7 +95,7 @@
       "lon": -80.1918,
       "filename": "miami-fl.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:24:05.196323+00:00"
+      "model_run": "2026-12-24T22:29:56.363217+00:00"
     },
     {
       "name": "Atlanta, GA",
@@ -103,7 +103,7 @@
       "lon": -84.388,
       "filename": "atlanta-ga.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:24:06.064895+00:00"
+      "model_run": "2026-12-24T22:29:57.017577+00:00"
     },
     {
       "name": "Boston, MA",
@@ -111,7 +111,7 @@
       "lon": -71.0589,
       "filename": "boston-ma.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:24:06.878810+00:00"
+      "model_run": "2026-12-24T22:29:57.689112+00:00"
     },
     {
       "name": "Detroit, MI",
@@ -119,7 +119,7 @@
       "lon": -83.0458,
       "filename": "detroit-mi.json",
       "data_points": 156,
-      "model_run": "2026-12-24T13:24:07.639174+00:00"
+      "model_run": "2026-12-24T22:29:58.650153+00:00"
     }
   ],
   "status": "success"
